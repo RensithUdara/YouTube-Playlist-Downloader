@@ -4,6 +4,7 @@ Desktop Application Builder for YouTube Playlist Downloader Pro
 Creates a standalone desktop application using PyInstaller.
 """
 
+import utils.http_session
 import utils.transport
 import utils.session
 import os
